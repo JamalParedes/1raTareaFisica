@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro Lugar en el Universo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Raleway:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ======= CANVAS ESTELAR ======= -->
+  <canvas id="starfield"></canvas>
+
+  <!-- ======= HEADER / PORTADA ======= -->
+  <header class="hero">
+    <div class="hero__badge">Ciencias Naturales · Física</div>
+    <div class="hero__orbit-ring ring1"></div>
+    <div class="hero__orbit-ring ring2"></div>
+    <div class="hero__orbit-ring ring3"></div>
+    <div class="hero__content">
+      <p class="hero__sub reveal">Elementos de astrofísica</p>
+      <h1 class="hero__title reveal">
+        Nuestro Lugar<br/>
+        <span class="hero__title--accent">en el Universo</span>
+      </h1>
+      <p class="hero__desc reveal">
+        y nuestra responsabilidad como ciudadanos del planeta
+      </p>
+      <div class="hero__meta reveal">
+        <span class="hero__chip">🎯 Ética ciudadana</span>
+        <span class="hero__chip">🌌 Astrofísica</span>
+        <span class="hero__chip">🌱 Responsabilidad</span>
+      </div>
+      <div class="hero__scroll reveal">
+        <span>Desliza para explorar</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======= SECCIÓN 1: INTRODUCCIÓN ======= -->
+    <section class="section intro" id="intro">
+      <div class="section__label">01 · Introducción</div>
+      <div class="container">
+        <h2 class="section__title reveal">¿Dónde estamos?</h2>
+        <p class="section__lead reveal">
+          Desde tiempos antiguos, la humanidad ha alzado la vista al cielo con asombro y curiosidad.
+          Hoy sabemos que existimos en un rincón de un universo inmenso, y ese conocimiento cambia la forma en que nos vemos a nosotros mismos.
+        </p>
+
+        <div class="intro__cards">
+          <div class="intro__card reveal">
+            <div class="intro__card-icon">☀️</div>
+            <h3>Sistema Solar</h3>
+            <p>Nuestro hogar local: el Sol y los ocho planetas que orbitan a su alrededor, junto a lunas, asteroides y cometas. Un sistema formado hace 4,600 millones de años.</p>
+          </div>
+          <div class="intro__card reveal">
+            <div class="intro__card-icon">🌀</div>
+            <h3>Las Galaxias</h3>
+            <p>Enormes colecciones de estrellas, gas, polvo y materia oscura unidas por la gravedad. El universo observable contiene más de dos billones de galaxias.</p>
+          </div>
+          <div class="intro__card reveal">
+            <div class="intro__card-icon">🌌</div>
+            <h3>La Vía Láctea</h3>
+            <p>Nuestra galaxia espiral barrada: contiene entre 100,000 y 400,000 millones de estrellas. El Sol reside en uno de sus brazos espirales, a 26,000 años luz del centro.</p>
+          </div>
+          <div class="intro__card reveal">
+            <div class="intro__card-icon">🤝</div>
+            <h3>Responsabilidad</h3>
+            <p>Comprender la inmensidad del universo nos invita a valorar nuestro planeta, único hogar conocido con vida, y a actuar con respeto, humildad y responsabilidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= SECCIÓN 2: INVESTIGACIÓN / MAPA MENTAL ======= -->
+    <section class="section research" id="investigacion">
+      <div class="section__label">02 · Investigación</div>
+      <div class="container">
+        <h2 class="section__title reveal">Mapa del Cosmos</h2>
+        <p class="section__lead reveal">
+          Organización visual de los conceptos clave sobre el sistema solar y nuestra galaxia.
+        </p>
+
+        <!-- MAPA MENTAL VISUAL -->
+        <div class="mindmap reveal">
+          <!-- Nodo central -->
+          <div class="mindmap__center">
+            <div class="mindmap__center-inner">
+              <span class="mindmap__center-icon">🌍</span>
+              <span>Nuestro<br/>Cosmos</span>
+            </div>
+          </div>
+
+          <!-- Rama: Sistema Solar -->
+          <div class="mindmap__branch branch--solar">
+            <div class="mindmap__branch-title">
+              <span class="branch-icon">☀️</span> Sistema Solar
+            </div>
+            <div class="mindmap__leaves">
+              <div class="mindmap__leaf">
+                <strong>¿Qué es?</strong>
+                <p>Conjunto formado por el Sol y todos los cuerpos celestes que orbitan a su alrededor, atraídos por su enorme gravedad.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>Planetas rocosos</strong>
+                <p>Mercurio, Venus, Tierra y Marte. Pequeños, densos, superficie sólida. Cercanos al Sol.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>Planetas gaseosos</strong>
+                <p>Júpiter, Saturno, Urano y Neptuno. Gigantes, compuestos principalmente de gas y hielo.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>Otros componentes</strong>
+                <p>Lunas, asteroides (cinturón entre Marte y Júpiter), cometas, meteoroides y el viento solar.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>El Sol</strong>
+                <p>Estrella de tipo G que contiene el 99.8% de toda la masa del sistema solar. Fuente de luz, calor y vida.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rama: Galaxia -->
+          <div class="mindmap__branch branch--galaxy">
+            <div class="mindmap__branch-title">
+              <span class="branch-icon">🌀</span> Galaxias
+            </div>
+            <div class="mindmap__leaves">
+              <div class="mindmap__leaf">
+                <strong>¿Qué son?</strong>
+                <p>Sistemas masivos compuestos de estrellas, nebulosas, materia oscura y energía oscura, unidos por la gravedad.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>Tipos</strong>
+                <p>Espirales (como la Vía Láctea), elípticas, lenticulares e irregulares. Cada una con millones o billones de estrellas.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rama: Vía Láctea -->
+          <div class="mindmap__branch branch--milky">
+            <div class="mindmap__branch-title">
+              <span class="branch-icon">🌌</span> Vía Láctea
+            </div>
+            <div class="mindmap__leaves">
+              <div class="mindmap__leaf">
+                <strong>Forma</strong>
+                <p>Galaxia espiral barrada. Vista desde arriba, presenta cuatro brazos principales que se extienden desde un núcleo central.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>Tamaño</strong>
+                <p>Unos 100,000 años luz de diámetro. Contiene entre 100 y 400 mil millones de estrellas.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>Nuestro lugar</strong>
+                <p>El Sol está en el Brazo de Orión, a unos 26,000 años luz del centro galáctico.</p>
+              </div>
+              <div class="mindmap__leaf">
+                <strong>Rotación</strong>
+                <p>El sistema solar tarda unos 225 millones de años en dar una vuelta completa alrededor del centro de la galaxia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TABLA PLANETAS -->
+        <div class="planets-strip reveal">
+          <h3 class="planets-strip__title">Los 8 Planetas del Sistema Solar</h3>
+          <div class="planets-strip__row">
+            <div class="planet-item" style="--c:#b5b5b5"><div class="planet-dot"></div><span>Mercurio</span></div>
+            <div class="planet-item" style="--c:#e8cda0"><div class="planet-dot"></div><span>Venus</span></div>
+            <div class="planet-item" style="--c:#4fa3e0"><div class="planet-dot"></div><span>Tierra</span></div>
+            <div class="planet-item" style="--c:#c1440e"><div class="planet-dot"></div><span>Marte</span></div>
+            <div class="planet-item" style="--c:#c88b3a"><div class="planet-dot"></div><span>Júpiter</span></div>
+            <div class="planet-item" style="--c:#e4d191"><div class="planet-dot"></div><span>Saturno</span></div>
+            <div class="planet-item" style="--c:#5580aa"><div class="planet-dot"></div><span>Urano</span></div>
+            <div class="planet-item" style="--c:#4b70dd"><div class="planet-dot"></div><span>Neptuno</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= SECCIÓN 3: REFLEXIÓN ÉTICA ======= -->
+    <section class="section ethics" id="reflexion">
+      <div class="section__label">03 · Reflexión Ética</div>
+      <div class="nebula-bg"></div>
+      <div class="container">
+        <h2 class="section__title reveal">Una Mirada hacia Adentro</h2>
+        <p class="section__lead reveal">
+          El conocimiento del universo no solo nos enseña ciencia, nos transforma como seres humanos.
+        </p>
+
+        <div class="ethics__grid">
+
+          <div class="ethics__block reveal">
+            <div class="ethics__q">
+              <span class="ethics__num">01</span>
+              <p>¿Qué significa que la Tierra sea solo una pequeña parte del universo?</p>
+            </div>
+            <div class="ethics__a">
+              <p>
+                Imagina que toda la historia de la humanidad, cada guerra, cada obra de arte, cada persona que amaste, cabe en un punto apenas visible desde el espacio. Esa perspectiva, que el científico Carl Sagan llamó el "<em>punto azul pálido</em>", nos recuerda que somos extraordinariamente pequeños en el cosmos.
+              </p>
+              <p>
+                Pero ser pequeños no significa ser insignificantes. Significa que cada momento en este planeta es precioso. Que nuestra existencia, en un rincón de una galaxia entre billones, es un milagro improbable que merece ser cuidado y celebrado.
+              </p>
+            </div>
+          </div>
+
+          <div class="ethics__block reveal">
+            <div class="ethics__q">
+              <span class="ethics__num">02</span>
+              <p>¿Por qué es crucial cuidar nuestro planeta si es nuestro único hogar conocido?</p>
+            </div>
+            <div class="ethics__a">
+              <p>
+                De todos los mundos explorados hasta hoy, ninguno alberga vida como la Tierra. No tenemos un planeta de repuesto. El aire que respiras, el agua que bebes, la diversidad de seres vivos que nos rodean: todo forma parte de un sistema frágil y extraordinariamente complejo.
+              </p>
+              <p>
+                Cuando contaminamos, cuando destruimos ecosistemas o cuando ignoramos el cambio climático, no solo dañamos la naturaleza: nos dañamos a nosotros mismos y privamos a las generaciones futuras de heredar el único hogar que tenemos en el universo.
+              </p>
+            </div>
+          </div>
+
+          <div class="ethics__values reveal">
+            <h3>El universo y nuestros valores</h3>
+            <div class="ethics__values-grid">
+              <div class="ethics__value-card">
+                <div class="ethics__value-icon">🙏</div>
+                <h4>Humildad</h4>
+                <p>Contemplar la vastedad del cosmos disuelve el ego. Ninguna persona, nación o ideología es el centro del universo. Somos polvo de estrellas que aprendió a pensar.</p>
+              </div>
+              <div class="ethics__value-card">
+                <div class="ethics__value-icon">💙</div>
+                <h4>Respeto</h4>
+                <p>Si la vida es un fenómeno tan escaso y valioso en el universo, cada ser viviente merece respeto profundo. Respetarnos entre nosotros es reconocer lo extraordinario que somos.</p>
+              </div>
+              <div class="ethics__value-card">
+                <div class="ethics__value-icon">⚡</div>
+                <h4>Responsabilidad</h4>
+                <p>Somos la única especie conocida capaz de comprender el universo y, también, de destruir su propio planeta. Ese poder exige responsabilidad sin precedentes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ethics__actions reveal">
+            <h3>Acciones cotidianas del ciudadano cósmico</h3>
+            <div class="ethics__actions-list">
+              <div class="ethics__action">
+                <span class="action-num">01</span>
+                <div>
+                  <strong>Reducir, reutilizar, reciclar</strong>
+                  <p>Cada residuo que reduces es un paso hacia la sostenibilidad del único hogar que tenemos.</p>
+                </div>
+              </div>
+              <div class="ethics__action">
+                <span class="action-num">02</span>
+                <div>
+                  <strong>Respetar la diversidad</strong>
+                  <p>En un universo de billones de estrellas, cada persona es un mundo único. La diversidad es riqueza.</p>
+                </div>
+              </div>
+              <div class="ethics__action">
+                <span class="action-num">03</span>
+                <div>
+                  <strong>Consumir con consciencia</strong>
+                  <p>Elegir productos sostenibles y locales, reducir el uso de plásticos y cuidar el agua.</p>
+                </div>
+              </div>
+              <div class="ethics__action">
+                <span class="action-num">04</span>
+                <div>
+                  <strong>Cultivar la empatía</strong>
+                  <p>Tratamos mejor lo que conocemos. Informarse sobre el medio ambiente y compartir ese conocimiento.</p>
+                </div>
+              </div>
+              <div class="ethics__action">
+                <span class="action-num">05</span>
+                <div>
+                  <strong>Sembrar vida</strong>
+                  <p>Plantar árboles, cuidar jardines, apoyar la biodiversidad local. Pequeñas acciones, gran impacto.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= SECCIÓN 4: INFOGRAFÍA ======= -->
+    <section class="section infographic" id="infografia">
+      <div class="section__label">04 · Infografía</div>
+      <div class="container">
+        <h2 class="section__title reveal">El Universo en Cifras</h2>
+        <p class="section__lead reveal">
+          Datos, curiosidades y mensajes sobre nuestro lugar en el cosmos.
+        </p>
+
+        <!-- FILA 1: Números grandes -->
+        <div class="infog__big-numbers reveal">
+          <div class="infog__big-num">
+            <div class="big-num__val">4.6<span>mil millones</span></div>
+            <div class="big-num__label">años tiene el Sistema Solar</div>
+          </div>
+          <div class="infog__divider"></div>
+          <div class="infog__big-num">
+            <div class="big-num__val">2<span>billones</span></div>
+            <div class="big-num__label">de galaxias en el universo observable</div>
+          </div>
+          <div class="infog__divider"></div>
+          <div class="infog__big-num">
+            <div class="big-num__val">100K<span>años luz</span></div>
+            <div class="big-num__label">de diámetro tiene la Vía Láctea</div>
+          </div>
+        </div>
+
+        <!-- FILA 2: Tarjetas de datos curiosos -->
+        <div class="infog__cards reveal">
+          <div class="infog__card infog__card--blue">
+            <div class="infog__card-icon">🌞</div>
+            <div class="infog__card-tag">El Sol</div>
+            <p>Un millón de Tierras cabrían dentro del Sol. Aun así, el Sol es una estrella de tamaño medio comparada con otras en nuestra galaxia.</p>
+          </div>
+          <div class="infog__card infog__card--purple">
+            <div class="infog__card-icon">💫</div>
+            <div class="infog__card-tag">Vía Láctea</div>
+            <p>Si pudieras viajar a la velocidad de la luz, tardarías <strong>100,000 años</strong> en cruzar nuestra galaxia de un extremo al otro.</p>
+          </div>
+          <div class="infog__card infog__card--cyan">
+            <div class="infog__card-icon">⭐</div>
+            <div class="infog__card-tag">Estrellas</div>
+            <p>Los átomos de tu cuerpo fueron forjados en el corazón de estrellas extintas. Literalmente somos <strong>polvo estelar</strong> con consciencia.</p>
+          </div>
+          <div class="infog__card infog__card--green">
+            <div class="infog__card-icon">🌍</div>
+            <div class="infog__card-tag">La Tierra</div>
+            <p>En los 13,800 millones de años del universo, la Tierra es relativamente joven. Y la vida humana, en esa escala, apenas un instante.</p>
+          </div>
+          <div class="infog__card infog__card--orange">
+            <div class="infog__card-icon">🚀</div>
+            <div class="infog__card-tag">Distancias</div>
+            <p>La estrella más cercana al Sol, Próxima Centauri, está a 4.2 años luz. Con el cohete más rápido actual, tardaríamos <strong>18,000 años</strong>.</p>
+          </div>
+          <div class="infog__card infog__card--pink">
+            <div class="infog__card-icon">🌑</div>
+            <div class="infog__card-tag">Materia Oscura</div>
+            <p>El 95% del universo es materia y energía oscura que no podemos ver ni detectar directamente. Todo lo que conocemos es solo el 5%.</p>
+          </div>
+        </div>
+
+        <!-- FILA 3: Mensajes éticos en formato destacado -->
+        <div class="infog__messages reveal">
+          <h3 class="infog__messages-title">Mensajes del Cosmos</h3>
+          <div class="infog__message-strip">
+            <div class="infog__message">
+              <div class="infog__message-icon">🌱</div>
+              <p><strong>Cuidar la Tierra</strong> no es una opción política.<br/>Es la única forma de garantizar nuestro futuro.</p>
+            </div>
+            <div class="infog__message">
+              <div class="infog__message-icon">🤝</div>
+              <p>Somos <strong>8,000 millones de humanos</strong> en un planeta pequeño.<br/>La convivencia no es opcional, es necesaria.</p>
+            </div>
+            <div class="infog__message">
+              <div class="infog__message-icon">🔭</div>
+              <p>El conocimiento científico <strong>nos libera del miedo</strong><br/>y nos ayuda a tomar mejores decisiones.</p>
+            </div>
+            <div class="infog__message">
+              <div class="infog__message-icon">💡</div>
+              <p>Cada pequeña acción positiva <strong>importa</strong>.<br/>El universo comenzó con un solo punto.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FILA 4: Timeline del universo -->
+        <div class="infog__timeline reveal">
+          <h3 class="infog__messages-title">Línea del Tiempo Cósmica</h3>
+          <div class="timeline">
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <strong>Hace 13,800 Ma</strong>
+                <p>Big Bang: inicio del universo</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <strong>Hace 13,500 Ma</strong>
+                <p>Primeras galaxias y estrellas</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <strong>Hace 4,600 Ma</strong>
+                <p>Formación del sistema solar y la Tierra</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <strong>Hace 3,500 Ma</strong>
+                <p>Aparición de los primeros seres vivos</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <strong>Hace 300,000 años</strong>
+                <p>Homo sapiens en África</p>
+              </div>
+            </div>
+            <div class="timeline__item timeline__item--now">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <strong>Hoy</strong>
+                <p>Tú, leyendo esto, en un punto azul pálido</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======= SECCIÓN 5: MENSAJE FINAL ======= -->
+    <section class="section finale" id="conclusion">
+      <div class="section__label">05 · Conclusión</div>
+      <div class="container finale__container">
+        <div class="finale__quote reveal">
+          <div class="finale__quote-mark">"</div>
+          <blockquote>
+            La Tierra es un escenario muy pequeño en una vasta arena cósmica. En nuestra oscuridad, en toda esta vastedad, no hay ningún indicio de que vaya a llegar ayuda desde otro lugar para salvarnos de nosotros mismos.
+          </blockquote>
+          <cite>— Carl Sagan, Pale Blue Dot, 1994</cite>
+        </div>
+
+        <div class="finale__pillars reveal">
+          <div class="finale__pillar">
+            <div class="finale__pillar-icon">🌍</div>
+            <h3>Un solo hogar</h3>
+            <p>En la inmensidad del cosmos, no conocemos otro planeta que albergue vida. La Tierra no es un recurso ilimitado, es un regalo frágil que recibimos y debemos entregar a quienes vendrán.</p>
+          </div>
+          <div class="finale__pillar">
+            <div class="finale__pillar-icon">🫂</div>
+            <h3>Juntos</h3>
+            <p>Los problemas del planeta, el cambio climático, la injusticia social, la contaminación, no tienen soluciones individuales. La humanidad solo puede prosperar actuando en colectivo, con empatía y solidaridad.</p>
+          </div>
+          <div class="finale__pillar">
+            <div class="finale__pillar-icon">✨</div>
+            <h3>El legado</h3>
+            <p>Cada generación recibe el mundo de sus ancestros y lo entrega a sus descendientes. Lo que hagamos hoy, nuestras decisiones, hábitos y valores, define el mundo que habitarán quienes aún no han nacido.</p>
+          </div>
+        </div>
+
+        <div class="finale__closing reveal">
+          <p>
+            El universo nos enseña que somos <strong>pequeños</strong>, pero la ética nos recuerda que esa pequeñez no nos exime de responsabilidad. Todo lo contrario: en un cosmos tan vasto e indiferente, el hecho de que nos importe, que seamos capaces de amar, proteger y construir, nos hace <strong>extraordinarios</strong>.
+          </p>
+          <div class="finale__tagline">
+            Somos polvo de estrellas con <span class="highlight">conciencia</span>.<br/>
+            Usémosla.
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="footer__content">
+      <div class="footer__subject">Ciencias Naturales · Física</div>
+      <div class="footer__title">Nuestro Lugar en el Universo</div>
+      <div class="footer__competencia">Competencia: Ética ciudadana y desarrollo personal y espiritual</div>
+    </div>
+    <div class="footer__stars">✦ ✧ ✦</div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
